@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- 🚨 Google Analytics (GA4) - Tourmaker 통합 관리 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JLH9GD9SVR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JLH9GD9SVR');
+    </script>
+    <!-- // Google Analytics 끝 -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 🌟 카카오톡/SNS 공유 시 보여질 썸네일 및 정보 설정 (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="2026 영월신천초등학교 글로벌 영어 캠프 제안서">
+    <meta property="og:description" content="세부 CELLA 어학원과 함께하는 8박 9일의 특별한 영어 캠프 및 문화 체험 일정">
+    <!-- 웹페이지 내 이미지를 무조건 썸네일로 사용 (세부 리조트 이미지) -->
+    <meta property="og:image" content="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <!-- // SNS 설정 끝 -->
+
+    <title>2026 영월신천초 글로벌 영어 캠프: Smart Guidebook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        
+        /* Hero Background - Cebu Vibe */
+        .hero-bg-main { 
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(14, 165, 233, 0.6)), url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        } 
+        
+        /* Interactive Elements */
+        .nav-link { transition: all 0.3s; }
+        .nav-link:hover, .nav-link.active { color: #0ea5e9; border-bottom-color: #0ea5e9; }
+        
+        /* Table Styling */
+        .schedule-table th { white-space: nowrap; }
+        .schedule-table td { vertical-align: middle; }
+        .schedule-table tr:hover { background-color: rgba(241, 245, 249, 0.8); }
+        
+        html { scroll-behavior: smooth; }
+        
+        /* Play Button Overlay */
+        .play-overlay { background: rgba(0, 0, 0, 0.4); transition: all 0.3s; }
+        .group:hover .play-overlay { background: rgba(0, 0, 0, 0.2); }
+        .play-icon { transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .group:hover .play-icon { transform: scale(1.2); }
+
+        /* Note Pad Style */
+        .notepad {
+            background-color: #fef9c3;
+            background-image: linear-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 100% 2rem;
+            line-height: 2rem;
+            font-family: 'Noto Sans KR', sans-serif;
+            border-left: 4px solid #0ea5e9;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+        .notepad:focus { outline: none; background-color: #fef08a; }
+        
+        /* Roadmap Styling */
+        .roadmap-step { position: relative; }
+        .roadmap-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 2rem;
+            left: 50%;
+            width: 100%;
+            height: 2px;
+            background: #cbd5e1;
+            z-index: 0;
+            transform: translateX(50%);
+        }
+        @media (max-width: 768px) {
+            .roadmap-step:not(:last-child)::after {
+                width: 2px;
+                height: 100%;
+                top: 50%;
+                left: 2rem;
+                transform: translate(0, 50%);
+            }
+        }
+    </style>
+</head>
+<body class="antialiased bg-slate-50">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Tourmaker Logo & D-Day -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker Logo" class="h-8 w-auto">
+                    <!-- D-Day Counter Badge -->
+                    <div id="d-day-badge" class="bg-sky-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md animate-pulse">
+                        Calculating...
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Button (Hamburger) -->
+                <div class="md:hidden">
+                    <a href="#mynote" class="text-yellow-600 font-bold text-sm mr-2"><i class="fa-solid fa-pen-to-square"></i> MY노트</a>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6 text-sm font-medium">
+                        <a href="#overview"    class="nav-link px-3 py-2 border-b-2 border-transparent hover:text-sky-600">전체일정</a>
+                        <a href="#academy"     class="nav-link px-3 py-2 border-b-2 border-transparent hover:text-sky-600">어학원소개</a>
+                        <a href="#curriculum"  class="nav-link px-3 py-2 border-b-2 border-transparent hover:text-sky-600">상세시간표</a>
+                        <a href="#video"       class="nav-link px-3 py-2 border-b-2 border-transparent hover:text-sky-600">현지영상</a>
+                        <a href="#mynote"      class="nav-link px-3 py-2 border-b-2 border-transparent text-yellow-600 font-bold"><i class="fa-solid fa-pen-to-square"></i> MY 노트</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- Mobile Secondary Nav -->
+        <div class="md:hidden overflow-x-auto whitespace-nowrap bg-slate-50 border-b border-slate-200">
+            <div class="flex px-4 py-2 space-x-6 text-xs font-medium text-slate-600 justify-center">
+                <a href="#overview" class="block">전체일정</a>
+                <a href="#academy" class="block">어학원</a>
+                <a href="#curriculum" class="block">시간표</a>
+                <a href="#video" class="block">영상</a>
+                <a href="#mynote" class="block text-yellow-600 font-bold">★MY노트</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-bg-main text-white text-center flex items-center justify-center min-h-[75vh] relative">
+            <div class="container mx-auto px-4 z-10 flex flex-col items-center">
+                <!-- School Info Badge -->
+                <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md border border-white/30 text-white px-5 py-2 rounded-full text-sm font-bold mb-6 shadow-lg">
+                    <i class="fa-solid fa-school"></i> 영월신천초등학교 전용 제안서
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight drop-shadow-lg">
+                    글로벌 리더로 성장하는 첫걸음,<br>
+                    <span class="text-yellow-300">세부 CELLA 어학 캠프</span>
+                </h1>
+                
+                <div class="mt-4 max-w-3xl mx-auto bg-slate-900/60 backdrop-blur-sm p-6 rounded-xl border border-slate-700">
+                    <p class="text-lg md:text-xl text-slate-200 font-medium leading-relaxed">
+                        신천초등학교 학생들의 성공적인 어학연수 경험을 바탕으로,<br>
+                        올해는 <strong class="text-sky-400">학습과 문화체험의 밸런스가 완벽한 세부 프리미엄 캠프</strong>를 제안합니다.
+                    </p>
+                </div>
+                
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4 text-lg font-bold">
+                    <div class="bg-sky-600 text-white shadow-lg p-4 rounded-lg flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> 7월 25일 (토) ~ 8월 2일 (일) [8박 9일]
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9-Day Roadmap Overview -->
+        <section id="overview" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <span class="text-sky-600 font-bold tracking-wider uppercase">Camp Roadmap</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">8박 9일 전체 일정 로드맵</h2>
+                    <p class="text-slate-500 mt-2">출국부터 귀국까지, 알차게 구성된 일주일의 흐름을 확인하세요.</p>
+                </div>
+
+                <div class="max-w-6xl mx-auto">
+                    <!-- Roadmap Visualization (5 Steps) -->
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-6 md:gap-4">
+                        
+                        <!-- Step 1 -->
+                        <div class="roadmap-step flex flex-col items-center text-center">
+                            <div class="w-16 h-16 bg-white border-4 border-sky-500 rounded-full flex items-center justify-center text-2xl shadow-lg z-10 mb-4 text-sky-600">
+                                🛫
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-800">1일차 (토)</h3>
+                            <p class="text-sm text-sky-600 font-bold mb-3 bg-sky-100 px-3 py-1 rounded-full">출국 & 이동</p>
+                            <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 text-sm w-full h-full">
+                                <ul class="text-left space-y-1.5 text-slate-600">
+                                    <li>• 인천공항 집결 및 수속</li>
+                                    <li>• 필리핀(세부) 도착</li>
+                                    <li>• 전용차량 픽업</li>
+                                    <li>• 숙소 이동 및 취침</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="roadmap-step flex flex-col items-center text-center">
+                            <div class="w-16 h-16 bg-white border-4 border-sky-500 rounded-full flex items-center justify-center text-2xl shadow-lg z-10 mb-4 text-sky-600">
+                                📝
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-800">2일차 (일)</h3>
+                            <p class="text-sm text-sky-600 font-bold mb-3 bg-sky-100 px-3 py-1 rounded-full">적응 & OT</p>
+                            <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 text-sm w-full h-full">
+                                <ul class="text-left space-y-1.5 text-slate-600">
+                                    <li>• 오전 충분한 휴식</li>
+                                    <li>• <strong>레벨 테스트 진행</strong></li>
+                                    <li>• 생필품 쇼핑 (SM몰)</li>
+                                    <li>• 안전 교육 및 OT</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="roadmap-step flex flex-col items-center text-center">
+                            <div class="w-16 h-16 bg-white border-4 border-sky-500 rounded-full flex items-center justify-center text-2xl shadow-lg z-10 mb-4 text-sky-600">
+                                🏫
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-800">3~7일차 (평일)</h3>
+                            <p class="text-sm text-sky-600 font-bold mb-3 bg-sky-100 px-3 py-1 rounded-full">정규 수업</p>
+                            <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 text-sm w-full h-full border-l-4 border-l-yellow-400">
+                                <ul class="text-left space-y-1.5 text-slate-600">
+                                    <li>• 오전/오후 정규수업</li>
+                                    <li>• <strong>1:1 집중 레슨</strong></li>
+                                    <li>• 그룹 액티비티</li>
+                                    <li>• 수료식 (금요일)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="roadmap-step flex flex-col items-center text-center">
+                            <div class="w-16 h-16 bg-white border-4 border-sky-500 rounded-full flex items-center justify-center text-2xl shadow-lg z-10 mb-4 text-sky-600">
+                                🏖️
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-800">8일차 (토)</h3>
+                            <p class="text-sm text-sky-600 font-bold mb-3 bg-sky-100 px-3 py-1 rounded-full">전일 문화체험</p>
+                            <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 text-sm w-full h-full border-l-4 border-l-green-400">
+                                <ul class="text-left space-y-1.5 text-slate-600">
+                                    <li>• 세부 시티투어</li>
+                                    <li>• 주요 역사 유적지 답사</li>
+                                    <li>• 현지 문화 체험</li>
+                                    <li>• 쇼핑 및 특식 제공</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="roadmap-step flex flex-col items-center text-center">
+                            <div class="w-16 h-16 bg-white border-4 border-sky-500 rounded-full flex items-center justify-center text-2xl shadow-lg z-10 mb-4 text-sky-600">
+                                🏠
+                            </div>
+                            <h3 class="font-bold text-lg text-slate-800">9일차 (일)</h3>
+                            <p class="text-sm text-sky-600 font-bold mb-3 bg-sky-100 px-3 py-1 rounded-full">귀국 준비</p>
+                            <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-200 text-sm w-full h-full">
+                                <ul class="text-left space-y-1.5 text-slate-600">
+                                    <li>• 오전 추가 체험 및 휴식</li>
+                                    <li>• 공항 이동 및 수속</li>
+                                    <li>• 인천공항 도착</li>
+                                    <li>• 안전 귀가 및 해산</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academy Details (Only CELLA) -->
+        <section id="academy" class="py-20 bg-white border-t">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <span class="text-slate-500 font-bold tracking-wider uppercase">Premium Academy</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">세부 CELLA 어학원</h2>
+                    <p class="text-slate-500 mt-2">최고의 강사진과 리조트급 시설을 자랑하는 검증된 교육 기관입니다.</p>
+                </div>
+
+                <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl p-8 md:p-12 overflow-hidden relative">
+                    <!-- Decorative element -->
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-sky-100 rounded-bl-full -z-10 opacity-50"></div>
+                    
+                    <div class="flex flex-col md:flex-row gap-10 items-center">
+                        <!-- Text Content -->
+                        <div class="flex-1 space-y-6">
+                            <div class="inline-block bg-sky-100 text-sky-700 font-bold px-3 py-1 rounded-full text-sm border border-sky-200">
+                                <i class="fa-solid fa-map-location-dot"></i> 필리핀 세부 (Cebu City)
+                            </div>
+                            <h3 class="text-3xl font-black text-slate-800 leading-tight">
+                                학습과 휴양이 조화로운<br>최적의 영어 캠프
+                            </h3>
+                            
+                            <div class="space-y-4">
+                                <div class="flex gap-3">
+                                    <div class="text-sky-500 mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                                    <div>
+                                        <h4 class="font-bold text-slate-800">검증된 교육 기관</h4>
+                                        <p class="text-sm text-slate-600 mt-1">2006년 설립되어 필리핀 교육부(TESDA) 및 이민국(SSP)의 정식 인가를 받은 명문 어학원입니다.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-3">
+                                    <div class="text-sky-500 mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                                    <div>
+                                        <h4 class="font-bold text-slate-800">프리미엄 기숙사 & 부대시설</h4>
+                                        <p class="text-sm text-slate-600 mt-1">안전한 콘도/리조트형 신축 기숙사와 수영장, 매점 등 학생들의 편의를 위한 완벽한 인프라를 제공합니다.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-3">
+                                    <div class="text-sky-500 mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                                    <div>
+                                        <h4 class="font-bold text-slate-800">Power Speaking 특화</h4>
+                                        <p class="text-sm text-slate-600 mt-1">1:1 맞춤형 수업의 비중을 높여 단기간에 영어 말하기 자신감을 극대화하는 커리큘럼을 운영합니다.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Image Gallery / Visuals -->
+                        <div class="flex-1 w-full">
+                            <div class="grid grid-cols-2 gap-3">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.vd8S48rKv2xLgyKDNG8eAwHaEc?w=474&h=379&c=7&p=0" alt="CELLA Facility 1" class="rounded-xl shadow-md w-full h-40 object-cover hover:scale-105 transition duration-300 cursor-pointer">
+                                <img src="https://cebu-sakura.com/uploads/blog/fd3cf53ce50b1e7b8b76ccb5e8dbb19b.JPG" alt="CELLA Classroom" class="rounded-xl shadow-md w-full h-40 object-cover hover:scale-105 transition duration-300 cursor-pointer">
+                                <div class="col-span-2 bg-slate-50 border border-slate-200 p-4 rounded-xl text-center">
+                                    <p class="text-sm text-slate-700 font-medium">안전한 치안과 쾌적한 환경,<br>학생 만족도가 가장 높은 캠퍼스입니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail Schedule Section -->
+        <section id="curriculum" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <span class="text-blue-600 font-bold tracking-wider uppercase">Detail Schedule</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">일일 상세 시간표 (CELLA 정규수업)</h2>
+                    <p class="text-slate-500 mt-2">월요일부터 금요일까지 진행되는 집중력 높은 하루 일과입니다.</p>
+                </div>
+
+                <!-- Table Container -->
+                <div class="max-w-5xl mx-auto bg-white rounded-xl shadow-xl border border-slate-200 overflow-hidden">
+                    <div class="p-4 bg-sky-600 text-white flex justify-between items-center">
+                        <h3 class="text-lg md:text-xl font-bold flex items-center gap-2">
+                            <i class="fa-regular fa-clock"></i> 정규 수업 시간표 (3일차 ~ 7일차)
+                        </h3>
+                    </div>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse schedule-table min-w-[600px]">
+                            <thead>
+                                <tr class="bg-slate-100 text-slate-600 text-sm tracking-wider border-b-2 border-slate-200">
+                                    <th class="p-4 w-1/4">시간 (Time)</th>
+                                    <th class="p-4 w-1/4">수업 형태</th>
+                                    <th class="p-4 w-2/4">주요 내용 (Activities)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm md:text-base text-slate-700">
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">07:00 ~ 08:00</td>
+                                    <td class="p-4 font-bold text-sky-700">Breakfast</td>
+                                    <td class="p-4">기상 및 아침식사 (한식/현지식 뷔페)</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">08:00 ~ 09:35</td>
+                                    <td class="p-4 font-bold">1:1 집중 레슨</td>
+                                    <td class="p-4">Grammar & Listening 집중 훈련</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">09:40 ~ 11:15</td>
+                                    <td class="p-4 font-bold">Group Class</td>
+                                    <td class="p-4">원어민 발음 교정 & 그룹 토론 (Creative Speaking)</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">11:20 ~ 12:05</td>
+                                    <td class="p-4 font-bold">Self-Study</td>
+                                    <td class="p-4">자기 주도 학습 및 배운 내용 복습</td>
+                                </tr>
+                                <tr class="bg-orange-50 border-b font-medium text-orange-800">
+                                    <td class="p-4 font-mono font-bold">12:05 ~ 13:05</td>
+                                    <td class="p-4 font-bold"><i class="fa-solid fa-utensils"></i> Lunch</td>
+                                    <td class="p-4">점심식사 및 자유 휴식 시간</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">13:05 ~ 14:40</td>
+                                    <td class="p-4 font-bold">1:1 집중 레슨</td>
+                                    <td class="p-4">Speaking & Writing (영어 일기 첨삭 포함)</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">14:45 ~ 16:20</td>
+                                    <td class="p-4 font-bold">Activity / P.E</td>
+                                    <td class="p-4">체육 활동 (수영, 탁구 등) 및 리프레시</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">16:25 ~ 18:00</td>
+                                    <td class="p-4 font-bold">Group Class</td>
+                                    <td class="p-4">어휘력(Vocabulary) 향상 및 생활 영어</td>
+                                </tr>
+                                <tr class="bg-orange-50 border-b font-medium text-orange-800">
+                                    <td class="p-4 font-mono font-bold">18:00 ~ 19:00</td>
+                                    <td class="p-4 font-bold"><i class="fa-solid fa-utensils"></i> Dinner</td>
+                                    <td class="p-4">저녁식사 및 휴식</td>
+                                </tr>
+                                <tr class="border-b hover:bg-slate-50">
+                                    <td class="p-4 font-mono font-bold text-slate-500">19:00 ~ 20:30</td>
+                                    <td class="p-4 font-bold text-indigo-600">Evening Study</td>
+                                    <td class="p-4">영어 일기 작성 점검, 단어 테스트, 자율학습</td>
+                                </tr>
+                                <tr class="bg-slate-100 font-medium">
+                                    <td class="p-4 font-mono font-bold text-slate-500">21:00 ~</td>
+                                    <td class="p-4 font-bold text-slate-800"><i class="fa-solid fa-moon"></i> Sleep</td>
+                                    <td class="p-4">점호, 개인 정비 및 취침 (다음 날을 위한 휴식)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Gallery Section -->
+        <section id="video" class="py-20 bg-white border-t">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <span class="text-sky-600 font-bold tracking-wider uppercase">Visual Insight</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2">현지 영상 미리보기</h2>
+                    <p class="text-slate-500 mt-2">어학원의 생생한 분위기와 시설을 영상으로 먼저 만나보세요.</p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto">
+                    <!-- Video 1: Cebu CELLA Official -->
+                    <div class="bg-white p-4 rounded-2xl shadow-lg border border-slate-200">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-sky-100 text-sky-700 px-2 py-1 rounded text-xs font-bold">어학원 소개</span>
+                            <h4 class="font-bold text-lg">세부 CELLA 어학원 투어</h4>
+                        </div>
+                        <div class="relative aspect-video rounded-xl overflow-hidden bg-slate-900 cursor-pointer group" onclick="playVideo(this, '731pXPIpEsw')">
+                            <img src="https://img.youtube.com/vi/731pXPIpEsw/maxresdefault.jpg" alt="CELLA Video Thumbnail" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                            <div class="absolute inset-0 flex items-center justify-center play-overlay">
+                                <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center border-2 border-white play-icon">
+                                    <span class="text-white text-3xl ml-2">▶</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-3 text-sm text-slate-600">실제 학생들이 생활할 기숙사와 강의실, 부대시설을 꼼꼼하게 확인하실 수 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Personal Assistant Section (Checklist & Memo) -->
+        <section id="mynote" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-4"><i class="fa-solid fa-suitcase-rolling text-sky-600"></i> 스마트 준비물 체크</h2>
+                <p class="text-center text-slate-500 mb-10">출국 전 놓치기 쉬운 준비물과 주요 협의 사항을 메모해 두세요.</p>
+                
+                <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                    <!-- 1. Smart Checklist -->
+                    <div id="checklist" class="bg-white p-6 rounded-2xl shadow-lg border border-slate-200">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-list-check text-sky-600"></i> 어학연수 필수 준비물
+                        </h3>
+                        
+                        <div id="checklist-container" class="space-y-3 h-[400px] overflow-y-auto pr-2">
+                            <!-- JS generates items -->
+                        </div>
+                        <div class="mt-6 text-center">
+                            <button onclick="resetChecklist()" class="text-xs text-slate-400 underline hover:text-slate-600 bg-slate-100 px-3 py-1 rounded">모든 체크 해제하기</button>
+                        </div>
+                    </div>
+
+                    <!-- 2. My Yellow Note -->
+                    <div class="flex flex-col">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2 px-2">
+                            <i class="fa-solid fa-pen-to-square text-yellow-600"></i> MY 노트 (자동 저장)
+                        </h3>
+                        <div class="relative flex-grow">
+                            <!-- Yellow Pad Note -->
+                            <textarea id="travel-memo" 
+                                class="notepad w-full h-[450px] p-6 text-lg text-slate-800 resize-none rounded-lg"
+                                placeholder="학교 요청 사항, 학부모 미팅 내용, 학생 특이사항 등을 편하게 적어두세요.&#10;인터넷이 끊겨도 이 기기에 자동 저장됩니다."></textarea>
+                            
+                            <div id="save-status" class="absolute bottom-4 right-4 text-xs font-bold text-slate-500 bg-white/70 backdrop-blur px-2 py-1 rounded shadow-sm border border-slate-200">
+                                자동 저장 대기중...
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact -->
+        <section id="contact" class="py-20 bg-white border-t">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-2xl font-bold mb-8">영월신천초 전담 투어메이커</h2>
+                <div class="max-w-md mx-auto bg-slate-50 p-8 rounded-2xl shadow-lg border-t-4 border-sky-600">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker Logo" class="h-8 mx-auto mb-5">
+                    <p class="text-slate-600 mb-6 text-sm">작년의 성공적인 운영 노하우를 살려<br>올해도 완벽한 안전과 교육 효과를 약속드립니다.</p>
+                    <div class="space-y-3 bg-white p-4 rounded-lg border border-slate-200">
+                        <p class="font-medium text-slate-700 flex justify-between">
+                            <span>총괄 책임</span> 
+                            <a href="tel:01094437881" class="text-sky-600 font-bold hover:underline">이재명 대표 (010-9443-7881)</a>
+                        </p>
+                        <hr class="border-slate-100">
+                        <p class="font-medium text-slate-700 flex justify-between">
+                            <span>실무 담당</span> 
+                            <a href="tel:01042494026" class="text-sky-600 font-bold hover:underline">조혁 이사 (010-4249-4026)</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="container mx-auto px-4 text-center flex flex-col items-center">
+            
+            <p class="mb-2 font-medium text-slate-300">영월신천초등학교 학생들의 밝은 미래를 응원합니다.</p>
+            <p class="text-sm text-slate-500 mb-8">&copy; 2026 Tourmaker. All Rights Reserved.</p>
+            
+            <!-- Link Box as requested -->
+            <a href="https://tourmaker.kr" target="_blank" class="group relative inline-flex items-center justify-center bg-white/10 hover:bg-white/20 text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 border border-white/20 overflow-hidden">
+                <span class="relative z-10 flex items-center gap-3">
+                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker" class="h-5 brightness-0 invert">
+                    투어메이커 홈페이지 바로가기
+                </span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Video Play Logic
+        function playVideo(element, videoId) {
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+            iframe.title = "YouTube Video";
+            iframe.className = "w-full h-full";
+            iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+            iframe.allowFullscreen = true;
+            
+            element.innerHTML = '';
+            element.appendChild(iframe);
+            element.classList.remove('cursor-pointer', 'group'); 
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            
+            // D-Day Counter (Target: 2026-07-25)
+            const dDayBadge = document.getElementById('d-day-badge');
+            const today = new Date();
+            today.setHours(0,0,0,0);
+            const startDate = new Date('2026-07-25T00:00:00'); 
+            startDate.setHours(0,0,0,0);
+            
+            const diff = Math.ceil((startDate - today) / (1000 * 60 * 60 * 24));
+
+            if (diff > 0) {
+                dDayBadge.innerHTML = `<i class="fa-regular fa-clock"></i> 출국까지 D-${diff}일`;
+            } else if (diff === 0) {
+                dDayBadge.innerText = "D-Day! 필리핀으로 출발";
+                dDayBadge.classList.remove('bg-sky-600');
+                dDayBadge.classList.add('bg-red-600', 'animate-bounce');
+            } else {
+                dDayBadge.innerText = "캠프 진행 중";
+            }
+
+            // My Yellow Note (Auto-save) using a specific key for Sincheon
+            const memoArea = document.getElementById('travel-memo');
+            const saveStatus = document.getElementById('save-status');
+            const memoKey = 'sincheon_camp_memo_2026';
+            
+            const savedMemo = localStorage.getItem(memoKey);
+            if (savedMemo) {
+                memoArea.value = savedMemo;
+            }
+
+            memoArea.addEventListener('input', function() {
+                localStorage.setItem(memoKey, this.value);
+                saveStatus.innerText = "자동 저장 완료 " + new Date().toLocaleTimeString().slice(0, -3);
+                saveStatus.classList.add('text-green-600', 'border-green-200');
+                setTimeout(() => {
+                    saveStatus.classList.remove('text-green-600', 'border-green-200');
+                }, 2000);
+            });
+
+            // Checklist Logic
+            const checklistContainer = document.getElementById('checklist-container');
+            const checklistItems = [
+                { id: 'sc_passport', text: '여권 (유효기간 6개월 이상 필수 확인)' },
+                { id: 'sc_eticket', text: 'E-티켓 (왕복 항공권 사본)' },
+                { id: 'sc_consent', text: '부모 동의서 및 영문 주민등록등본 (필요시)' },
+                { id: 'sc_insurance', text: '여행자 보험 가입 증서' },
+                { id: 'sc_money', text: '개인 용돈 (미 달러 환전 권장)' },
+                { id: 'sc_clothes', text: '여름 의류 (반팔, 반바지 넉넉히)' },
+                { id: 'sc_jacket', text: '얇은 긴팔 가디건 (에어컨 시설용)' },
+                { id: 'sc_swim', text: '수영복, 래시가드, 물안경, 아쿠아슈즈' },
+                { id: 'sc_sun', text: '자외선 차단제, 선글라스, 모자' },
+                { id: 'sc_wash', text: '개인 세면도구 (칫솔, 치약, 샤워타올)' },
+                { id: 'sc_meds', text: '개인 상비약 (멀미약, 소화제, 밴드)' },
+                { id: 'sc_study', text: '필기구, 영어 사전, 개인 독서 책' }
+            ];
+
+            checklistItems.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'flex items-center p-3 bg-white rounded-lg border border-slate-200 hover:bg-slate-50 transition-colors shadow-sm';
+                div.innerHTML = `
+                    <input type="checkbox" id="${item.id}" class="h-5 w-5 text-sky-600 rounded border-gray-300 focus:ring-sky-500 cursor-pointer">
+                    <label for="${item.id}" class="ml-3 text-slate-700 font-medium cursor-pointer flex-grow select-none">${item.text}</label>
+                `;
+                checklistContainer.appendChild(div);
+                
+                const checkbox = div.querySelector('input');
+                // Load saved state
+                checkbox.checked = localStorage.getItem(item.id) === 'true';
+                // Save state on change
+                checkbox.addEventListener('change', (e) => localStorage.setItem(item.id, e.target.checked));
+            });
+
+            // Global function to reset checklist
+            window.resetChecklist = function() {
+                if(confirm('체크리스트 기록을 모두 지우시겠습니까?')) {
+                    checklistItems.forEach(item => {
+                        localStorage.removeItem(item.id);
+                        document.getElementById(item.id).checked = false;
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
